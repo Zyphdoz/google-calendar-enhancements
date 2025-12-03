@@ -1,0 +1,22 @@
+{
+    "name": "Google Calendar Enhancements",
+    "version": "0.0.1",
+    "description": "Overrides the default theme in Discord",
+    "manifest_version": 3,
+    "author": "ZyphDoz",
+    "action":{
+        "default_title": "Google Calendar Enhancements"
+    },
+    "permissions": [],
+    "host_permissions": ["https://calendar.google.com//"],
+    "content_scripts": [
+    {
+      "matches": ["https://*.calendar.google.com/*"],
+      "all_frames": true,
+      "js": [
+        "showCountdownToNextTask.js",
+        "hideCalendarsFromLeftPanel.js"
+      ]
+    }
+  ]
+}
