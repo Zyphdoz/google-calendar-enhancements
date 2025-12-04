@@ -1,7 +1,7 @@
 {
     "name": "Google Calendar Enhancements",
     "version": "0.0.1",
-    "description": "Overrides the default theme in Discord",
+    "description": "Shows a countdown to your next task in the browser tab and optionally hide calendars from the My Calendars list view on the left.",
     "manifest_version": 3,
     "author": "ZyphDoz",
     "action":{
